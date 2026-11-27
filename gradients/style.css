@@ -20,10 +20,10 @@
 	--space-xl: calc(var(--space-md) * 4);
 
 /* Colours */
-	--color-bg: rgb(34, 26, 81);
-	--color-main: rgb(231, 202, 237);
-	--color-accent: rgb(252, 115, 168);
-	--color-mid: rgb(12, 12, 158);
+	--color-bg: rgb(36, 24, 92);
+	--color-main: rgb(246, 214, 240);
+	--color-accent: rgb(255, 128, 196);
+	--color-mid: rgb(72, 32, 156);
 	--color-hover: rgb(183, 179, 255);
 
 /* Fonts */
