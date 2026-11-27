@@ -7,6 +7,7 @@ main {
 
 	/* Every section stays light here, instead of the colour bands the articles use */
 	section {
+		display: block;
 		color: var(--color-bg);
 		background-color: var(--color-main);
 		padding-block: var(--space-md);
@@ -30,7 +31,9 @@ main > header {
 	padding-inline: var(--space-sm);
 
 	p {
-		margin-block: var(--space-md) 0;
+		margin-block-start: var(--space-md);
+		margin-block-end: 0;
+		margin-inline: auto;
 	}
 }
 

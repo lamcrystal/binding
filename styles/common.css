@@ -1,40 +1,54 @@
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
 
-/* Design system shared by every page. Each article's style.css only changes what's different, like its colours */
+/* Design system shared by every page. Each page's own CSS only changes what's different, like its colours */
 
 :root {
 /* Text sizes, all built from the body size */
 	--text-body: 1.1rem;
 	--text-sm: calc(var(--text-body) * 1.1);
-	--text-md: calc(var(--text-body) * 1.5);
-	--text-lg: calc(var(--text-body) * 1.6);
+	--text-md: calc(var(--text-body) * 1.25);
+	--text-lg: calc(var(--text-body) * 1.5);
 	--text-xl: calc(var(--text-body) * 2);
 	--text-h2: calc(var(--text-body) * 2.4);
-	--text-h1: calc(var(--text-body) * 4.2);
-	--text-title-key: calc(var(--text-body))* 8;
+	--text-h1: calc(var(--text-body) * 3.7);
 
-/* Spacing */
+/* Big word in each title: fills the phone width, but stops growing on very wide screens */
+	--text-title-key-min: var(--text-h1);
+	--text-title-key-max: calc(var(--text-body) * 10);
+	--text-title-key: clamp(var(--text-title-key-min), 22vw, var(--text-title-key-max));
+
+/* The rest of each title, half the size of the key word */
+	--text-title-rest: calc(var(--text-title-key) / 2);
+
+/* Nav grows with the screen, between body size on small phones and --text-lg on wider screens */
+	--text-nav: clamp(var(--text-body), 5.5vw, var(--text-lg));
+
+/* Spacing, built from one line of body text */
 	--space-xs: calc(var(--space-md) / 10);
 	--space-sm: calc(var(--space-md) / 2);
 	--space-md: calc(var(--text-body) * 1.6);
 	--space-lg: calc(var(--space-md) * 2);
 	--space-xl: calc(var(--space-md) * 4);
 
+/* Colours: neutral for the cover, each article swaps in its own palette */
 	--color-bg: rgb(20, 20, 20);
 	--color-main: rgb(245, 244, 240);
 	--color-accent: rgb(200, 200, 200);
 
-/* Fonts */
+/* Fonts: Bebas Neue only for big moments, Rubik for everything smaller */
 	--font-heading: "Bebas Neue", sans-serif;
 	--font-body: "Rubik", sans-serif;
+
+/* Width */
+	--text-width: 55ch;
 }
 
 body {
 	font-family: var(--font-body);
 	font-size: var(--text-body);
+	line-height: 1.6;
 	color: var(--color-main);
 	background-color: var(--color-bg);
-	line-height: 1.6;
 }
 
 /* Side padding on each part instead of body so the colour bands can go edge to edge */
@@ -46,19 +60,20 @@ footer {
 }
 
 /* Headings */
-h1, h2 {
+h1,
+h2 {
 	font-family: var(--font-heading);
+	font-weight: 400;
 	line-height: 1;
 }
 
 h1 {
-	font-size: var(--text-h1);
+	font-size: var(--text-title-rest);
 
-	/* Key word of the title huge on its own line */
+/* Key word of the title huge on its own line */
 	.title-key {
 		display: block;
 		font-size: var(--text-title-key);
-		line-height: 0.9;
 	}
 }
 
@@ -78,16 +93,17 @@ h3 {
 	margin-block-start: var(--space-md);
 	margin-block-end: var(--space-sm);
 
-	/* Linked labels in the text colour instead of the accent, so linked and unlinked ones match */
+	/* Linked labels in the text colour, so linked and unlinked ones match */
 	a {
 		color: var(--color-main);
 	}
 }
 
-/* Body text */
+/* Body text at a readable line length */
 p {
 	max-inline-size: var(--text-width);
 	margin-block-end: var(--space-md);
+	text-wrap: pretty;
 }
 
 /* Links */
@@ -95,8 +111,9 @@ a {
 	color: var(--color-accent);
 	text-decoration: underline;
 
+	/* Underline disappears on hover, which works on every colour band */
 	&:hover {
-		color: var(--color-main);
+		text-decoration: none;
 	}
 }
 
@@ -115,7 +132,7 @@ body > header {
 	inset-block-start: 0;
 	z-index: 10;
 	font-family: var(--font-heading);
-	font-size: var(--text-md);
+	font-size: var(--text-nav);
 	background-color: var(--color-accent);
 	padding-block: var(--space-sm);
 
@@ -136,8 +153,9 @@ body > header {
 		color: var(--color-bg);
 		text-decoration: none;
 
+		/* Underline appears on hover */
 		&:hover {
-			color: var(--color-main);
+			text-decoration: underline;
 		}
 	}
 
@@ -147,11 +165,15 @@ body > header {
 	}
 }
 
-/* Article title area as a light band, like a book cover */
+/* Article title band, the same height on every article so the space around the title stays the same no matter how long the title is */
 article > header {
+	min-block-size: 70vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: end;
 	color: var(--color-bg);
 	background-color: var(--color-main);
-	padding-block: var(--space-md);
+	padding-block: var(--space-lg);
 
 	/* Author, date and source small and dark on the light band */
 	p,
@@ -162,10 +184,10 @@ article > header {
 		margin-block-end: 0;
 	}
 
+	/* Subtitle one step up from body, smaller than before */
 	.subtitle {
 		font-size: var(--text-md);
 		line-height: 1.3;
-		color: var(--color-bg);
 		margin-block-start: var(--space-sm);
 		margin-block-end: var(--space-sm);
 	}
@@ -203,7 +225,7 @@ section:nth-of-type(3n+2) {
 	}
 }
 
-/* Sections 3, 6… flip to light */
+/* Sections 3, 6… flip to light, keeping the accent Bebas heading */
 section:nth-of-type(3n) {
 	color: var(--color-bg);
 	background-color: var(--color-main);
@@ -215,15 +237,14 @@ section:nth-of-type(3n) {
 	}
 }
 
-/* Quotes big and pushed to the right */
+/* Quotes big, with a line on the left */
 blockquote {
 	font-family: var(--font-heading);
 	font-size: var(--text-xl);
 	line-height: 1.1;
 	color: var(--color-main);
-	text-align: end;
-	padding-inline-end: var(--space-md);
-	border-inline-end: var(--space-xs) solid var(--color-accent);
+	padding-inline-start: var(--space-md);
+	border-inline-start: var(--space-xs) solid var(--color-accent);
 	margin-block: var(--space-lg);
 
 	p {
@@ -247,7 +268,6 @@ figure {
 
 	figcaption {
 		font-size: var(--text-sm);
-		text-align: end;
 		margin-block-start: var(--space-sm);
 	}
 }
@@ -258,8 +278,43 @@ footer {
 	padding-block: var(--space-md);
 
 	a {
-		font-size: var(--text-md);
 		font-family: var(--font-heading);
+		font-size: var(--text-lg);
 		text-decoration: none;
+
+		&:hover {
+			text-decoration: underline;
+		}
+	}
+}
+
+/* Desktop ------------------------------------------------------ */
+@media (width > 700px) {
+	/* Everything scales up, because every size is built from the body size */
+	:root {
+		--text-body: 1.25rem;
+	}
+
+	/* More side space on bigger screens */
+	body > header,
+	article > header,
+	section,
+	footer {
+		padding-inline: var(--space-lg);
+	}
+
+	/* Sections on a 12-column grid: heading in the left 4 columns, text in the right 8 */
+	section {
+		display: grid;
+		grid-template-columns: repeat(12, 1fr);
+		column-gap: var(--space-md);
+
+		> * {
+			grid-column: 5 / span 8;
+		}
+
+		> h2 {
+			grid-column: 1 / span 4;
+		}
 	}
 }
