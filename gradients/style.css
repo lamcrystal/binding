@@ -19,12 +19,12 @@
 	--space-lg: calc(var(--space-md) * 2);
 	--space-xl: calc(var(--space-md) * 4);
 
-/* Colours */
+/* Colours (sunset/ bisexual lighting, vaporwave influenced) */
 	--color-bg: rgb(44, 22, 96);
 	--color-main: rgb(246, 214, 240);
 	--color-mid: rgb(36, 44, 160);
 	--color-accent: rgb(255, 128, 196);
-	--color-accent2: rgb(129, 70, 206);
+	--color-accent2: rgb(109, 57, 178);
 	--color-hover: rgb(183, 179, 255);
 
 /* Fonts */
@@ -154,8 +154,20 @@ section {
 	padding-block: var(--space-lg);
 }
 
-/* Section 1: blue */
+/* Section 1: purple */
 section:nth-of-type(1) {
+	color: var(--color-main);
+	background-color: var(--color-accent2);
+
+	h2,
+	strong,
+	a {
+		color: var(--color-main);
+	}
+}
+
+/* Section 2: blue */
+section:nth-of-type(2) {
 	color: var(--color-main);
 	background-color: var(--color-mid);
 
@@ -164,17 +176,9 @@ section:nth-of-type(1) {
 	a {
 		color: var(--color-accent);
 	}
-}
 
-/* Section 2: brighter purple, with lilac headings and links since pink is too close in brightness */
-section:nth-of-type(2) {
-	color: var(--color-main);
-	background-color: var(--color-purple);
-
-	h2,
-	strong,
-	a {
-		color: var(--color-main);
+	a:hover {
+		color: var(--color-hover);
 	}
 
 	blockquote {
@@ -200,7 +204,7 @@ section:nth-of-type(3) {
 	}
 }
 
-/* Section 4: pale lilac, like the glow at the end */
+/* Section 4: pale lilac */
 section:nth-of-type(4) {
 	color: var(--color-bg);
 	background-color: var(--color-main);
@@ -210,6 +214,20 @@ section:nth-of-type(4) {
 	a,
 	blockquote {
 		color: var(--color-bg);
+	}
+
+	blockquote {
+		border-color: var(--color-bg);
+	}
+}
+
+/* Section 5: dark */
+section:nth-of-type(5) {
+	color: var(--color-main);
+	background-color: var(--color-bg);
+
+	a:hover {
+		color: var(--color-hover);
 	}
 }
 
