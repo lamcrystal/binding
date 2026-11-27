@@ -192,6 +192,16 @@ article > header {
 		margin-block-end: var(--space-sm);
 	}
 
+	/* Space between the title and the author */
+	hgroup {
+		margin-block-end: var(--space-md);
+	}
+
+	/* Small gap before the original article link */
+	.source {
+		margin-block-start: var(--space-sm);
+	}
+
 	a {
 		color: var(--color-bg);
 	}
