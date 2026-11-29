@@ -1,17 +1,19 @@
-/* Gradients: sunset, bisexual lighting and vaporwave colours */
+/* Gradients: lavender, pink and blue, like bisexual lighting and the top of a sunset */
 :root {
 	--color-bg: rgb(44, 22, 96);
-	--color-main: rgb(246, 214, 240);
-	--color-mid: rgb(36, 44, 160);
-	--color-accent: rgb(255, 128, 196);
-	--color-accent2: rgb(109, 57, 178);
+	--color-main: rgb(255, 214, 236);
+	--color-accent: rgb(171, 160, 255);
+
+	/* Extra sunset colours, only used for this page's bands */
+	--color-purple: rgb(109, 57, 178);
+	--color-blue: rgb(36, 44, 160);
+	--color-pink: rgb(255, 90, 200);
 }
 
 /* Five bands that move through the sunset. Counting starts at 2 because the title header is the first child */
-/* Section 1: purple */
 section:nth-child(2) {
 	color: var(--color-main);
-	background-color: var(--color-accent2);
+	background-color: var(--color-purple);
 
 	h2,
 	strong,
@@ -20,10 +22,9 @@ section:nth-child(2) {
 	}
 }
 
-/* Section 2: blue */
 section:nth-child(3) {
 	color: var(--color-main);
-	background-color: var(--color-mid);
+	background-color: var(--color-blue);
 
 	h2,
 	strong,
@@ -31,13 +32,17 @@ section:nth-child(3) {
 		color: var(--color-accent);
 	}
 
+	h2 {
+		color: var(--color-pink);
+	}
+
 	blockquote {
 		color: var(--color-main);
-		border-color: var(--color-main);
+		border-color: var(--color-pink);
 	}
 }
+}
 
-/* Section 3: pink */
 section:nth-child(4) {
 	color: var(--color-bg);
 	background-color: var(--color-accent);
@@ -54,10 +59,10 @@ section:nth-child(4) {
 	}
 }
 
-/* Section 4: pale lilac */
+/* Bisexual Lighting in neon pink, the colour the section is about */
 section:nth-child(5) {
 	color: var(--color-bg);
-	background-color: var(--color-main);
+	background-color: var(--color-pink);
 
 	h2,
 	strong,
@@ -67,14 +72,13 @@ section:nth-child(5) {
 	}
 
 	blockquote {
-		border-color: var(--color-bg);
+		border-color: var(--color-main);
 	}
 }
 
-/* Section 5: purple */
 section:nth-child(6) {
 	color: var(--color-main);
-	background-color: var(--color-accent2);
+	background-color: var(--color-purple);
 
 	h2,
 	strong,
@@ -82,8 +86,9 @@ section:nth-child(6) {
 		color: var(--color-main);
 	}
 
+	/* Pink quote */
 	blockquote {
 		color: var(--color-main);
-		border-color: var(--color-main);
+		border-color: var(--color-pink);
 	}
 }
