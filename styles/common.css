@@ -306,10 +306,13 @@ footer {
 	font-size: var(--text-sm);
 	padding-block: var(--space-md);
 	text-align: center;
+	color: var(--color-bg);
+	background-color: var(--color-accent);
 
 	a {
 		font-family: var(--font-heading);
 		font-size: var(--text-lg);
+		color: var(--color-bg);
 		text-decoration: none;
 
 		&:hover {
