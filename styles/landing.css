@@ -73,9 +73,9 @@ main > header {
 
 /* Each card borrows its article's palette */
 .gradients {
-	--color-bg: rgb(44, 22, 96);
-	--color-main: rgb(246, 214, 240);
-	--color-accent: rgb(255, 128, 196);
+	--color-bg: rgb(20, 23, 114);
+	--color-main: rgb(255, 195, 227);
+	--color-accent: rgb(211, 160, 255);
 }
 
 .feeling {

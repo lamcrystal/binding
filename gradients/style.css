@@ -1,93 +1,11 @@
-/* Gradients: lavender, pink and blue, like bisexual lighting and the top of a sunset */
+/* Gradients: dark indigo, soft pink and lavender */
 :root {
-	--color-bg: rgb(44, 22, 96);
-	--color-main: rgb(255, 214, 236);
-	--color-accent: rgb(171, 160, 255);
-
-	/* Extra sunset colours, only used for this page's bands */
-	--color-purple: rgb(109, 57, 178);
-	--color-blue: rgb(36, 44, 160);
-	--color-pink: rgb(255, 90, 200);
+	--color-bg: rgb(22, 25, 121);
+	--color-main: rgb(255, 195, 227);
+	--color-accent: rgb(211, 160, 255);
 }
 
-/* Five bands that move through the sunset. Counting starts at 2 because the title header is the first child */
-section:nth-child(2) {
-	color: var(--color-main);
-	background-color: var(--color-purple);
-
-	h2,
-	strong,
-	a {
-		color: var(--color-main);
-	}
-}
-
-section:nth-child(3) {
-	color: var(--color-main);
-	background-color: var(--color-blue);
-
-	h2,
-	strong,
-	a {
-		color: var(--color-accent);
-	}
-
-	h2 {
-		color: var(--color-pink);
-	}
-
-	blockquote {
-		color: var(--color-main);
-		border-color: var(--color-pink);
-	}
-}
-
-section:nth-child(4) {
+/* Lavender is too pale on the light bands, so headings there use the dark colour */
+section:nth-child(3n+4) h2 {
 	color: var(--color-bg);
-	background-color: var(--color-accent);
-
-	h2,
-	strong,
-	a {
-		color: var(--color-bg);
-	}
-
-	blockquote {
-		color: var(--color-bg);
-		border-color: var(--color-main);
-	}
-}
-
-/* Bisexual Lighting in neon pink, the colour the section is about */
-section:nth-child(5) {
-	color: var(--color-bg);
-	background-color: var(--color-pink);
-
-	h2,
-	strong,
-	a,
-	blockquote {
-		color: var(--color-bg);
-	}
-
-	blockquote {
-		border-color: var(--color-main);
-	}
-}
-
-section:nth-child(6) {
-	color: var(--color-main);
-	background-color: var(--color-purple);
-
-	h2,
-	strong,
-	a {
-		color: var(--color-main);
-	}
-
-	/* Pink quote */
-	blockquote {
-		color: var(--color-main);
-		border-color: var(--color-pink);
-	}
 }
