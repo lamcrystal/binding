@@ -100,7 +100,7 @@ h3 {
 }
 
 /* Body text at a readable line length */
-p {
+main p {
 	max-inline-size: var(--text-width);
 	margin-block-end: var(--space-md);
 	text-wrap: pretty;
@@ -286,6 +286,7 @@ figure {
 footer {
 	font-size: var(--text-sm);
 	padding-block: var(--space-md);
+	text-align: center;
 
 	a {
 		font-family: var(--font-heading);
