@@ -141,6 +141,7 @@ body > header {
 	inset-block-start: 0;
 	font-family: var(--font-heading);
 	font-size: var(--text-nav);
+	line-height: 1;
 	background-color: var(--color-accent);
 	padding-block: var(--space-sm);
 
@@ -150,7 +151,7 @@ body > header {
 		justify-content: space-between;
 		list-style: none;
 
-		/* On desktop they sit together in the middle with more space between them */
+		 /* On desktop they sit together in the middle */
 		@media (width > 700px) {
 			justify-content: center;
 			gap: var(--space-lg);
