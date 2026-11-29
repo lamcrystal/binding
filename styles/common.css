@@ -99,7 +99,7 @@ h3 {
 	}
 }
 
-/* Body text at a readable line length */
+/* Body text at a readable line length. Changed from p to main p when trying to fix footer spacing, asked Claude about it https://claude.ai/share/bd7958c8-d2b5-42e3-a189-41cccd2c389a */
 main p {
 	max-inline-size: var(--text-width);
 	margin-block-end: var(--space-md);
@@ -111,7 +111,7 @@ a {
 	color: var(--color-accent);
 	text-decoration: underline;
 
-	/* Underline disappears on hover, which works on every colour band */
+/* Underline disappears on hover, which works on every colour band */
 	&:hover {
 		text-decoration: none;
 	}
@@ -136,7 +136,7 @@ body > header {
 	background-color: var(--color-accent);
 	padding-block: var(--space-sm);
 
-	/* On mobile the links spread across the full width so all four fit on one line */
+/* On mobile the links spread across the full width so all four fit on one line */
 	ul {
 		display: flex;
 		justify-content: space-between;
@@ -175,7 +175,7 @@ article > header {
 	background-color: var(--color-main);
 	padding-block: var(--space-lg);
 
-	/* Author, date and source small and dark on the light band */
+	/* Author, date, source */
 	p,
 	time {
 		display: block;
@@ -184,7 +184,7 @@ article > header {
 		margin-block-end: 0;
 	}
 
-	/* Subtitle one step up from body, smaller than before */
+	/* Subtitle */
 	.subtitle {
 		font-size: var(--text-md);
 		line-height: 1.3;
