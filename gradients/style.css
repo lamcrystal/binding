@@ -55,7 +55,6 @@ section:nth-child(4) {
 }
 
 /* Section 4: pale lilac */
-section:nth-of-type(4) {
 section:nth-child(5) {
 	color: var(--color-bg);
 	background-color: var(--color-main);
