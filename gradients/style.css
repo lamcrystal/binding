@@ -5,11 +5,11 @@
 	--color-mid: rgb(36, 44, 160);
 	--color-accent: rgb(255, 128, 196);
 	--color-accent2: rgb(109, 57, 178);
-	--color-hover: rgb(183, 179, 255);
 }
 
+/* Five bands that move through the sunset. Counting starts at 2 because the title header is the first child */
 /* Section 1: purple */
-section:nth-of-type(1) {
+section:nth-child(2) {
 	color: var(--color-main);
 	background-color: var(--color-accent2);
 
@@ -21,7 +21,7 @@ section:nth-of-type(1) {
 }
 
 /* Section 2: blue */
-section:nth-of-type(2) {
+section:nth-child(3) {
 	color: var(--color-main);
 	background-color: var(--color-mid);
 
@@ -38,7 +38,7 @@ section:nth-of-type(2) {
 }
 
 /* Section 3: pink */
-section:nth-of-type(3) {
+section:nth-child(4) {
 	color: var(--color-bg);
 	background-color: var(--color-accent);
 
@@ -56,6 +56,7 @@ section:nth-of-type(3) {
 
 /* Section 4: pale lilac */
 section:nth-of-type(4) {
+section:nth-child(5) {
 	color: var(--color-bg);
 	background-color: var(--color-main);
 
@@ -72,7 +73,7 @@ section:nth-of-type(4) {
 }
 
 /* Section 5: purple */
-section:nth-of-type(5) {
+section:nth-child(6) {
 	color: var(--color-main);
 	background-color: var(--color-accent2);
 
