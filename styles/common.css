@@ -5,7 +5,7 @@
 :root {
 /* Text sizes, all built from the body size */
 	--text-body: 1.1rem;
-	--text-sm: calc(var(--text-body) * 1.1);
+	--text-sm: calc(var(--text-body) * 0.9);
 	--text-md: calc(var(--text-body) * 1.25);
 	--text-lg: calc(var(--text-body) * 1.5);
 	--text-xl: calc(var(--text-body) * 2);
@@ -173,8 +173,7 @@ body > header {
 		text-decoration: underline;
 	}
 }
-
-/* Article title band, the same height on every article so the space around the title stays the same no matter how long the title is */
+/* Article title band, at least 70% of the screen on every size, with the title sitting at the bottom like a book cover */
 article > header {
 	min-block-size: 70vh;
 	display: flex;
@@ -201,8 +200,8 @@ article > header {
 	}
 
 	/* Space between the title and the author */
-	hgroup {
-		margin-block-end: var(--space-md);
+	.byline {
+		margin-block-start: var(--space-md);
 	}
 
 	/* Small gap before the original article link */
