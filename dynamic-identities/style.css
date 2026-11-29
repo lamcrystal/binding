@@ -8,3 +8,8 @@
 section:nth-of-type(3n) h2 {
 	color: var(--color-bg);
 }
+
+/* Title sits on the right, so the three titles move left, across, then right through the book */
+h1 {
+	text-align: end;
+}
