@@ -3,7 +3,7 @@
 /* Design system shared by every page. Each page's own CSS only changes what's different, like its colours */
 
 :root {
-/* Text sizes, all built from the body size */
+	/* Text sizes, all built from the body size */
 	--text-body: 1.1rem;
 	--text-sm: calc(var(--text-body) * 0.9);
 	--text-md: calc(var(--text-body) * 1.25);
@@ -12,37 +12,37 @@
 	--text-h2: calc(var(--text-body) * 2.4);
 	--text-h1: calc(var(--text-body) * 3.7);
 
-/* Big word in each title: fills the phone width, but stops growing on very wide screens */
+	/* Big word in each title: fills the phone width, but stops growing on very wide screens */
 	--text-title-key-min: var(--text-h1);
 	--text-title-key-max: calc(var(--text-body) * 10);
 	--text-title-key: clamp(var(--text-title-key-min), 22vw, var(--text-title-key-max));
 
-/* The rest of each title, half the size of the key word */
+	/* The rest of each title, half the size of the key word */
 	--text-title-rest: calc(var(--text-title-key) / 2);
 
-/* Nav grows with the screen, between body size on small phones and --text-lg on wider screens */
+	/* Nav grows with the screen, between body size on small phones and --text-lg on wider screens */
 	--text-nav: clamp(var(--text-body), 5.5vw, var(--text-lg));
 
-/* Spacing, built from one line of body text */
+	/* Spacing, built from one line of body text */
 	--space-xs: calc(var(--space-md) / 10);
 	--space-sm: calc(var(--space-md) / 2);
 	--space-md: calc(var(--text-body) * 1.6);
 	--space-lg: calc(var(--space-md) * 2);
 	--space-xl: calc(var(--space-md) * 4);
 
-/* Colours: neutral for the cover, each article swaps in its own palette */
+	/* Colours: neutral for the cover, each article swaps in its own palette */
 	--color-bg: rgb(20, 20, 20);
 	--color-main: rgb(245, 244, 240);
 	--color-accent: rgb(200, 200, 200);
 
-/* Fonts: Bebas Neue only for big moments, Rubik for everything smaller */
+	/* Fonts: Bebas Neue only for big moments, Rubik for everything smaller */
 	--font-heading: "Bebas Neue", sans-serif;
 	--font-body: "Rubik", sans-serif;
 
-/* Width */
+	/* Width */
 	--text-width: 55ch;
 
-/* On desktop everything scales up, because every size is built from the body size */
+	/* On desktop everything scales up, because every size is built from the body size */
 	@media (width > 700px) {
 		--text-body: 1.25rem;
 	}
@@ -80,7 +80,7 @@ h2 {
 h1 {
 	font-size: var(--text-title-rest);
 
-/* Key word of the title huge on its own line */
+	/* Key word of the title huge on its own line */
 	.title-key {
 		display: block;
 		font-size: var(--text-title-key);
@@ -145,13 +145,13 @@ body > header {
 	background-color: var(--color-accent);
 	padding-block: var(--space-sm);
 
-/* On mobile the links spread across the full width so all four fit on one line */
+	/* On mobile the links spread across the full width so all four fit on one line */
 	ul {
 		display: flex;
 		justify-content: space-between;
 		list-style: none;
 
-		 /* On desktop they sit together in the middle */
+		/* On desktop they sit together in the middle */
 		@media (width > 700px) {
 			justify-content: center;
 			gap: var(--space-lg);
@@ -173,6 +173,7 @@ body > header {
 		text-decoration: underline;
 	}
 }
+
 /* Article title band, at least 70% of the screen on every size, with the title sitting at the bottom like a book cover */
 article > header {
 	min-block-size: 70vh;
@@ -219,6 +220,11 @@ Counting starts at 2 because the title header is the first child */
 section {
 	padding-block: var(--space-lg);
 
+	/* Whatever comes right after the heading starts level with it, so a quote at the top doesn't sit lower */
+	> h2 + * {
+		margin-block-start: 0;
+	}
+
 	/* Sections 1, 4, 7 stay dark, with bold text in the accent colour */
 	&:nth-child(3n+2) strong {
 		color: var(--color-accent);
@@ -240,11 +246,12 @@ section {
 		}
 	}
 
-	/* Sections 3, 6 flip to light, keeping the accent Bebas heading */
+	/* Sections 3, 6 flip to light, with dark headings since the accent colours are too pale on light */
 	&:nth-child(3n+4) {
 		color: var(--color-bg);
 		background-color: var(--color-main);
 
+		h2,
 		h3,
 		a {
 			color: var(--color-bg);
@@ -287,7 +294,7 @@ blockquote {
 	}
 }
 
-/* Quote with a credit underneath (the one the start of Dynamic Identities) */
+/* Quote with a credit underneath, like the one at the start of Dynamic Identities */
 figure {
 	margin-block: var(--space-lg);
 
@@ -301,6 +308,7 @@ figure {
 	}
 }
 
+/* Footer as an accent band like the nav, centered so every page opens and closes the same way */
 footer {
 	font-size: var(--text-sm);
 	padding-block: var(--space-md);
@@ -316,6 +324,32 @@ footer {
 
 		&:hover {
 			text-decoration: underline;
+		}
+	}
+
+	/* Small gap between the link and the course line */
+	p {
+		margin-block-start: var(--space-sm);
+	}
+
+	/* Mark made of the page's three colours, with a dark outline so every band shows on any background */
+	.mark {
+		display: block;
+		inline-size: var(--space-lg);
+		margin-inline: auto;
+		margin-block-end: var(--space-sm);
+		stroke: var(--color-bg);
+
+		.band-dark {
+			fill: var(--color-bg);
+		}
+
+		.band-accent {
+			fill: var(--color-accent);
+		}
+
+		.band-light {
+			fill: var(--color-main);
 		}
 	}
 }
