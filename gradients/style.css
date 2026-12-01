@@ -1,11 +1,6 @@
 /* Gradients: dark indigo, soft pink and lavender */
 :root {
-	--color-bg: rgb(22, 25, 121);
-	--color-main: rgb(255, 195, 227);
-	--color-accent: rgb(211, 160, 255);
-}
-
-/* Lavender is too pale on the light bands, so headings there use the dark colour */
-section:nth-child(3n+4) h2 {
-	color: var(--color-bg);
+	--color-bg: rgb(44, 22, 96);
+	--color-main: rgb(255, 214, 236);
+	--color-accent: rgb(171, 160, 255);
 }

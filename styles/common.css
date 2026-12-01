@@ -33,7 +33,7 @@
 /* Colours: light page with dark text and bands for the cover, each article swaps in its own palette */
 	--color-bg: rgb(245, 244, 240);
 	--color-main: rgb(20, 20, 20);
-	--color-accent: rgb(57, 52, 61);
+	--color-accent: rgb(20, 20, 20);
 
 /* Fonts: Bebas Neue only for big moments, Rubik for everything smaller */
 	--font-heading: "Bebas Neue", sans-serif;
@@ -151,7 +151,7 @@ body > header {
 		justify-content: space-between;
 		list-style: none;
 
-		 /* On desktop they sit together in the middle */
+		/* On desktop they sit together in the middle */
 		@media (width > 700px) {
 			justify-content: center;
 			gap: var(--space-lg);
@@ -173,6 +173,7 @@ body > header {
 		text-decoration: underline;
 	}
 }
+
 /* Article title band, at least 70% of the screen on every size, with the title sitting at the bottom like a book cover */
 article > header {
 	min-block-size: 70vh;
@@ -240,11 +241,12 @@ section {
 		}
 	}
 
-	/* Sections 3, 6 flip to light, keeping the accent Bebas heading */
+	/* Sections 3, 6 flip to light, with dark headings since the accent colours are too pale on light */
 	&:nth-child(3n+4) {
 		color: var(--color-bg);
 		background-color: var(--color-main);
 
+		h2,
 		h3,
 		a {
 			color: var(--color-bg);
@@ -290,7 +292,7 @@ blockquote {
 	}
 }
 
-/* Quote with a credit underneath (the one the start of Dynamic Identities) */
+/* Quote with a credit underneath, like the one at the start of Dynamic Identities */
 figure {
 	margin-block: var(--space-lg);
 
@@ -304,6 +306,7 @@ figure {
 	}
 }
 
+/* Footer as an accent band like the nav, centered so every page opens and closes the same way */
 footer {
 	font-size: var(--text-sm);
 	padding-block: var(--space-md);
@@ -320,5 +323,10 @@ footer {
 		&:hover {
 			text-decoration: underline;
 		}
+	}
+
+	/* Small gap between Return to top and the course line */
+	p {
+		margin-block-start: var(--space-sm);
 	}
 }
