@@ -33,7 +33,7 @@
 /* Colours: light page with dark text and bands for the cover, each article swaps in its own palette */
 	--color-bg: rgb(245, 244, 240);
 	--color-main: rgb(20, 20, 20);
-	--color-accent: rgb(20, 20, 20);
+	--color-accent: rgb(57, 52, 61);
 
 /* Fonts: Bebas Neue only for big moments, Rubik for everything smaller */
 	--font-heading: "Bebas Neue", sans-serif;
