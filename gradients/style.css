@@ -4,3 +4,7 @@
 	--color-main: rgb(255, 214, 236);
 	--color-accent: rgb(171, 160, 255);
 }
+
+.subtitle {
+	font-size: var(--text-lg);
+}
