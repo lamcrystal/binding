@@ -257,7 +257,10 @@ section {
 		grid-template-columns: repeat(12, 1fr);
 		column-gap: var(--space-md);
 
-		> * {
+		> p,
+		> h3,
+		> blockquote,
+		> figure {
 			grid-column: 5 / span 8;
 		}
 
