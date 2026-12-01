@@ -30,10 +30,10 @@
 	--space-lg: calc(var(--space-md) * 2);
 	--space-xl: calc(var(--space-md) * 4);
 
-/* Colours: neutral for the cover, each article swaps in its own palette */
-	--color-bg: rgb(20, 20, 20);
-	--color-main: rgb(245, 244, 240);
-	--color-accent: rgb(200, 200, 200);
+/* Colours: light page with dark text and bands for the cover, each article swaps in its own palette */
+	--color-bg: rgb(245, 244, 240);
+	--color-main: rgb(20, 20, 20);
+	--color-accent: rgb(20, 20, 20);
 
 /* Fonts: Bebas Neue only for big moments, Rubik for everything smaller */
 	--font-heading: "Bebas Neue", sans-serif;

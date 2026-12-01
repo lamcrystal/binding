@@ -1,18 +1,8 @@
-/* Cover page: a light page with the three chapters as cards in their own colours */
+/* Cover page stays dark so the three chapter covers stand out */
 main {
-	color: var(--color-bg);
-	background-color: var(--color-main);
-
-	/* Every section stays light here, instead of the colour bands the articles use */
 	section {
 		display: block;
-		color: var(--color-bg);
-		background-color: var(--color-main);
 		padding-block: var(--space-md);
-	}
-
-	h2 {
-		color: var(--color-bg);
 	}
 
 	ol {
@@ -20,7 +10,7 @@ main {
 	}
 }
 
-/* Book title and intro centered */
+/* Book title and intro centered, like a cover */
 main > header {
 	text-align: center;
 	padding-block-start: var(--space-lg);
@@ -39,16 +29,21 @@ main > header {
 	}
 }
 
-/* Each chapter card in its article's colours */
+/* Each chapter card is a mini version of its article's opening: light band, accent strip on top, title at the bottom */
 .chapter {
-	color: var(--color-main);
-	background-color: var(--color-bg);
+	min-block-size: 50vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: end;
+	color: var(--color-bg);
+	background-color: var(--color-main);
+	border-block-start: var(--space-sm) solid var(--color-accent);
 	padding-block: var(--space-md);
 	padding-inline: var(--space-md);
 	margin-block-end: var(--space-sm);
 
 	h2 a {
-		color: var(--color-main);
+		color: var(--color-bg);
 		text-decoration: none;
 
 		&:hover {
@@ -56,7 +51,7 @@ main > header {
 		}
 	}
 
-	/* Space only between the author and descriptio */
+	/* Space only between the author and description */
 	p {
 		margin-block-end: 0;
 	}
@@ -67,15 +62,14 @@ main > header {
 
 	.author {
 		font-size: var(--text-sm);
-		color: var(--color-accent);
 	}
 }
 
 /* Each card borrows its article's palette */
 .gradients {
-	--color-bg: rgb(20, 23, 114);
-	--color-main: rgb(255, 195, 227);
-	--color-accent: rgb(211, 160, 255);
+	--color-bg: rgb(44, 22, 96);
+	--color-main: rgb(255, 214, 236);
+	--color-accent: rgb(171, 160, 255);
 }
 
 .feeling {
