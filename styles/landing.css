@@ -1,7 +1,6 @@
-/* Cover page: each chapter card is a preview of its article's opening, in that article's colours */
+/* Cover: a calm light page. Each chapter card uses its article's palette, so the cover is a preview of the whole book */
 main {
 	section {
-		display: block;
 		padding-block: var(--space-md);
 	}
 
@@ -46,7 +45,7 @@ main > header {
 		}
 	}
 
-	/* The whole card is the link, so it fills the card and is easy to tap on a phone. Used claude for help https://claude.ai/share/44dac5a4-0b19-4ab0-9c97-a3b9dc63fabc */
+	/* The whole card is the link, so it fills the card and is easy to tap on a phone */
 	a {
 		min-block-size: 40vh;
 		display: flex;
@@ -54,6 +53,8 @@ main > header {
 		justify-content: end;
 		color: var(--color-bg);
 		text-decoration: none;
+		/* Thin dark line under the accent strip, like the line under the nav on each article */
+		border-block-start: var(--space-xs) solid var(--color-bg);
 		padding-block: var(--space-md);
 		padding-inline: var(--space-md);
 	}
@@ -109,10 +110,12 @@ main > header {
 	}
 }
 
+/* Colophon centered and small like the back page of a book, with a thin line above it which acts like a new page/ page break */
 .colophon {
 	text-align: center;
 	font-size: var(--text-sm);
 	border-block-start: var(--space-xs) solid var(--color-main);
+	margin-block-start: var(--space-lg);
 	padding-block-start: var(--space-lg);
 	padding-block-end: var(--space-lg);
 
