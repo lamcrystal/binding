@@ -5,6 +5,8 @@
 	--color-accent: rgb(171, 160, 255);
 }
 
+/* Subtitle opens the first section */
 .subtitle {
 	font-size: var(--text-lg);
+	line-height: 1.3;
 }
