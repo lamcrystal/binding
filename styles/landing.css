@@ -31,7 +31,7 @@ main > header {
 
 /* Each chapter card is a mini version of its article's opening: light band, accent strip on top, title at the bottom */
 .chapter {
-	min-block-size: 50vh;
+	min-block-size: 40vh;
 	display: flex;
 	flex-direction: column;
 	justify-content: end;
