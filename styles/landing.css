@@ -1,4 +1,4 @@
-/* Cover page stays dark so the three chapter covers stand out */
+/* Cover page: each chapter card is a preview of its article's opening, in that article's colours */
 main {
 	section {
 		display: block;

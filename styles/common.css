@@ -170,7 +170,9 @@ body > header {
 
 	/* Current page underlined so you know where you are */
 	a[aria-current="page"] {
-		text-decoration: underline;
+		color: var(--color-main);
+		background-color: var(--color-bg);
+		padding-inline: var(--space-sm);
 	}
 }
 
