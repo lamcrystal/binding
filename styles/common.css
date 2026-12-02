@@ -161,6 +161,8 @@ body > header {
 	a {
 		color: var(--color-bg);
 		text-decoration: none;
+		padding-inline: var(--space-sm);
+
 
 		/* Underline appears on hover */
 		&:hover {

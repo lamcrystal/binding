@@ -31,24 +31,35 @@ main > header {
 
 /* Each chapter card is a mini version of its article's opening: light band, accent strip on top, title at the bottom */
 .chapter {
-	min-block-size: 40vh;
-	display: flex;
-	flex-direction: column;
-	justify-content: end;
-	color: var(--color-bg);
 	background-color: var(--color-main);
 	border-block-start: var(--space-sm) solid var(--color-accent);
-	padding-block: var(--space-md);
-	padding-inline: var(--space-md);
 	margin-block-end: var(--space-sm);
 
-	h2 a {
+	/* On hover the card flips to its dark and light colours, like the current page in the nav */
+	&:hover {
+		background-color: var(--color-bg);
+		border-block-start-width: var(--space-md);
+
+		a,
+		h2 {
+			color: var(--color-main);
+		}
+	}
+
+	/* The whole card is the link, so it fills the card and is easy to tap on a phone. Used claude for help https://claude.ai/share/44dac5a4-0b19-4ab0-9c97-a3b9dc63fabc */
+	a {
+		min-block-size: 40vh;
+		display: flex;
+		flex-direction: column;
+		justify-content: end;
 		color: var(--color-bg);
 		text-decoration: none;
+		padding-block: var(--space-md);
+		padding-inline: var(--space-md);
+	}
 
-		&:hover {
-			text-decoration: underline;
-		}
+	h2 {
+		color: var(--color-bg);
 	}
 
 	/* Space only between the author and description */
