@@ -5,8 +5,11 @@
 	--color-accent: rgb(255, 117, 179);
 }
 
-/* Title stacked and swinging across the page. The main words use the shared title size from common */
+/* Title stacked and moves across the page (recommended by Michael and like its hooked on different sides?). The main words use the shared title size from common css style */
 h1 {
+	/* Tighten line height so the three parts read as one title more clearly*/
+	line-height: 0.9;
+
 	/* "on a" on its own line, centered and pink */
 	span:nth-child(2) {
 		display: block;
