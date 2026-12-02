@@ -40,7 +40,7 @@
 	--font-body: "Rubik", sans-serif;
 
 /* Width */
-	--text-width: 55ch;
+	--text-width: calc(var(--text-body)*30);
 
 /* On desktop everything scales up, because every size is built from the body size */
 	@media (width > 700px) {
@@ -200,9 +200,9 @@ article > header {
 		margin-block-end: var(--space-sm);
 	}
 
-	/* Space between the title and the author */
+	/* Space between the title and the author (by line) */
 	.byline {
-		margin-block-start: var(--space-md);
+		margin-block-start: var(--space-lg);
 	}
 
 	/* Small gap before the original article link */
@@ -292,7 +292,7 @@ blockquote {
 	}
 }
 
-/* Quote with a credit underneath, like the one at the start of Dynamic Identities */
+/* Quote with a credit underneath(the one at the start of Dynamic Identities) */
 figure {
 	margin-block: var(--space-lg);
 

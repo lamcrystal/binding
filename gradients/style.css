@@ -7,6 +7,6 @@
 
 /* Subtitle opens the first section */
 .subtitle {
-	font-size: var(--text-lg);
+	font-size: var(--text-md);
 	line-height: 1.3;
 }
