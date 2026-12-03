@@ -36,14 +36,10 @@ Every chapter opens the same way, like a book cover: a title band filling most o
 
 The layout is mobile first, with one breakpoint at 700px. Above it, sections become a 12-column grid with the heading on the left and the text on the right. The cover cards sit side by side from 1000px. The nav is sticky and identical on every page, with the current page highlighted in that page's dark and light colours.
 
-## Interaction
-
-Interaction is kept small and only on things you can click. Links that start underlined lose the underline on hover, and links that start without one gain it. Nothing changes colour except the cover cards, which flip to their chapter's dark colour on hover, like the current page in the nav. Each whole card is a link, so it's easy to tap on a phone.
-
 ## Image and SVG
 
 * **Image:** the cover illustration of a paint chip wall, with the three chapter palettes pulled out and named Calm, Customised and Chic. It sits between the intro and the chapter cards, so the chips being pulled out lead straight into the chapters.
-* **Inline SVG:** a small paint chip next to "Cover" in the nav, linking back to the cover. It's one drawing, coloured by each page's CSS variables, so it shows that chapter's palette on every page, the same idea as Davis's dynamic identity.
+* **Inline SVG:** a small paint chip under the original article link on each page. It's one drawing, coloured by each page's CSS variables, so it shows that chapter's palette on every page
 
 ## Build
 
