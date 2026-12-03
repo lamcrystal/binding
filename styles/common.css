@@ -179,7 +179,7 @@ body > header {
 
 /* Article title band, like a book cover with the title sitting at the bottom. It fills most of the phone screen, a bit less on desktop */
 article > header {
-	min-block-size: 80vh;
+	min-block-size: 70vh;
 	display: flex;
 	flex-direction: column;
 	justify-content: end;
