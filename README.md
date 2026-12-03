@@ -2,9 +2,9 @@ This is Crystal Lam's repository for Project 3: *Binding*, a website "book" for 
 
 The Designed Feeling brings together three texts about how design makes us feel a certain way, and how much of that feeling is designed on purpose. A soft gradient is meant to calm us down, a brand system is built to feel familiar even as it changes, and a mood board exists to sell a feeling before a product. The book asks the reader to notice that while it does the same thing to them.
 
-* **01 · [Gradients](https://lamcrystal.github.io/binding/gradients/)**: Daisy Alioto, 2019. Why soft colour fades are everywhere, and why they're meant to soothe.
-* **02 · [Dynamic Identities](https://lamcrystal.github.io/binding/dynamic-identities/)**: Paul Davis, 2015. How identities are designed as systems that change but stay recognisable.
-* **03 · [Hooked on a Feeling](https://lamcrystal.github.io/binding/hooked-on-a-feeling/)**: Michael Rock, 2015. Why brands now sell feelings instead of functions.
+* **01 · Gradients: Daisy Alioto, 2019. Why soft colour fades are everywhere, and why they're meant to soothe.
+* **02 · Dynamic Identities: Paul Davis, 2015. How identities are designed as systems that change but stay recognisable.
+* **03 · Hooked on a Feeling: Michael Rock, 2015. Why brands now sell feelings instead of functions.
 
 The order goes from what, to how, to why: a trend, the systems behind it, and why we want designed feelings in the first place. The book ends on Rock's last line, "we're left no choice but to favor what makes us feel", which is close to its title.
 
