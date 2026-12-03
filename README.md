@@ -2,9 +2,9 @@ This is Crystal Lam's repository for Project 3: *Binding*, a website "book" for 
 
 The Designed Feeling brings together three texts about how design makes us feel a certain way, and how much of that feeling is designed on purpose. A soft gradient is meant to calm us down, a brand system is built to feel familiar even as it changes, and a mood board exists to sell a feeling before a product. The book asks the reader to notice that while it does the same thing to them.
 
-* 01 · Gradients: Daisy Alioto, 2019. Why soft colour fades are everywhere, and why they're meant to soothe.
-* 02 · Dynamic Identities: Paul Davis, 2015. How identities are designed as systems that change but stay recognisable.
-* 03 · Hooked on a Feeling: Michael Rock, 2015. Why brands now sell feelings instead of functions.
+* 01 Gradients: Daisy Alioto, 2019. Why soft colour fades are everywhere, and why they're meant to soothe.
+* 02 Dynamic Identities: Paul Davis, 2015. How identities are designed as systems that change but stay recognisable.
+* 03 Hooked on a Feeling: Michael Rock, 2015. Why brands now sell feelings instead of functions.
 
 The order goes from what, to how, to why: a trend, the systems behind it, and why we want designed feelings in the first place. The book ends on Rock's last line, "we're left no choice but to favor what makes us feel", which is close to its title.
 
@@ -16,8 +16,8 @@ The book is set up like a paint chip catalogue. Paint is sold by mood, so each c
 
 Every chapter uses the same three colour roles: a dark, a light and an accent. The dark and light are the calm base, and the accent carries the feeling.
 
-* **Gradients:** indigo, soft pink and lavender. The essay defines gradients as "soft or pastel tones" meant to soothe, so the palette is soft on purpose, using the pinks, purples and blues of bisexual lighting from the text.
-* **Dynamic Identities:** navy, cream and marigold. Navy and cream are the fixed parts of an identity, and marigold is the one element let loose, which is how Davis says a dynamic identity works.
+* **Gradients:** indigo, soft pink and lavender. The essay defines gradients as "soft or pastel tones" meant to soothe, so the palette is soft on purpose, using the pinks, purples and blues inspired by bisexual lighting, sunsets, and vaporware references from the text.
+* **Dynamic Identities:** navy, cream and yellow. Navy and cream are the fixed parts of an identity, and yellow is the one element let loose, which is how Davis says a dynamic identity works.
 * **Hooked on a Feeling:** charcoal, seashell and pink. Rock's first section is "The Head and the Gut". The grey and off-white are the rational head, the neutral colours of luxury branding, and the pink is the gut breaking through.
 
 Sections repeat dark, accent, light as you scroll, so every chapter has the same rhythm in a different mood. The cover stays light and neutral so the three chapter palettes stand out.
@@ -36,14 +36,10 @@ Every chapter opens the same way, like a book cover: a title band filling most o
 
 The layout is mobile first, with one breakpoint at 700px. Above it, sections become a 12-column grid with the heading on the left and the text on the right. The cover cards sit side by side from 1000px. The nav is sticky and identical on every page, with the current page highlighted in that page's dark and light colours.
 
-## Interaction
-
-Interaction is kept small and only on things you can click. Links that start underlined lose the underline on hover, and links that start without one gain it. Nothing changes colour except the cover cards, which flip to their chapter's dark colour on hover, like the current page in the nav. Each whole card is a link, so it's easy to tap on a phone.
-
 ## Image and SVG
 
 * **Image:** the cover illustration of a paint chip wall, with the three chapter palettes pulled out and named Calm, Customised and Chic. It sits between the intro and the chapter cards, so the chips being pulled out lead straight into the chapters.
-* **Inline SVG:** a small paint chip next to "Cover" in the nav, linking back to the cover. It's one drawing, coloured by each page's CSS variables, so it shows that chapter's palette on every page, the same idea as Davis's dynamic identity.
+* **Inline SVG:** a small paint chip under the original article link on each page. It's one drawing, coloured by each page's CSS variables, so it shows that chapter's palette on every page
 
 ## Build
 
