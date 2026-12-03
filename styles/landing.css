@@ -72,7 +72,8 @@ main > header {
 		justify-content: end;
 		color: var(--color-bg);
 		text-decoration: none;
-		/* Thin dark line under the accent strip, like the line under the nav on each article */
+
+	/* Thin dark line under the accent strip, like the line under the nav on each article */
 		border-block-start: var(--space-xs) solid var(--color-bg);
 		padding-inline: var(--space-md);
 	}
