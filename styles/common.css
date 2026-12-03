@@ -214,6 +214,32 @@ article > header {
 	a {
 		color: var(--color-bg);
 	}
+
+	/* A tiny paint chip under the byline: the chapter's three colours, with the feeling its reading describes written underneath */
+	.chip {
+		display: flex;
+		flex-direction: column;
+		align-items: start;
+		gap: var(--space-xs);
+		margin-block-start: var(--space-md);
+
+		svg {
+			inline-size: var(--space-md);
+			stroke: var(--color-bg);
+		}
+
+		.swatch-light {
+			fill: var(--color-main);
+		}
+
+		.swatch-accent {
+			fill: var(--color-accent);
+		}
+
+		.swatch-dark {
+			fill: var(--color-bg);
+		}
+	}
 }
 
 /* Sections as colour bands that repeat every three sections, only inside articles so the cover stays plain.
