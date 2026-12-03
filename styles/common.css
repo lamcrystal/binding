@@ -58,6 +58,15 @@ body {
 	background-color: var(--color-bg);
 }
 
+/* Return to top glides up the page to reduce motion */
+html {
+	scroll-behavior: smooth;
+
+	@media (prefers-reduced-motion: reduce) {
+		scroll-behavior: auto;
+	}
+}
+
 /* Side padding on each part instead of body so the colour bands can go edge to edge */
 body > header,
 article > header,
@@ -121,6 +130,13 @@ main p {
 a {
 	color: var(--color-accent);
 	text-decoration: underline;
+
+	/* Keyboard focus gets an outline in the text colour, so it shows on every band, plus the same underline change as hover */
+	&:focus-visible {
+		outline: var(--space-xs) solid;
+		outline-offset: var(--space-xs);
+		text-decoration: none;
+	}
 }
 
 /* Emphasis */
@@ -158,14 +174,15 @@ body > header {
 		}
 	}
 
-	/* Every link gets the same padding, so the nav doesn't shift between pages and only the current one changes colour */
+/* Every link gets the same padding, so the nav doesn't shift between pages and only the current one changes colour */
 	a {
 		color: var(--color-bg);
 		text-decoration: none;
 		padding-inline: var(--space-sm);
 
-		/* Underline appears on hover */
-		&:hover {
+	/* Underline appears on hover or keyboard focus */
+		&:hover,
+		&:focus-visible {
 			text-decoration: underline;
 		}
 	}
@@ -340,16 +357,15 @@ footer {
 	color: var(--color-bg);
 	background-color: var(--color-accent);
 
-	/* Same dark rule as the nav, so the footer stays separate from an accent band above it */
-	border-block-start: var(--space-xs) solid var(--color-bg);
-
 	a {
 		font-family: var(--font-heading);
 		font-size: var(--text-lg);
 		color: var(--color-bg);
 		text-decoration: none;
 
-		&:hover {
+/* Underline appears on hover or keyboard focus */
+		&:hover,
+		&:focus-visible {
 			text-decoration: underline;
 		}
 	}

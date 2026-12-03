@@ -40,6 +40,11 @@ main > header {
 			grid-column: 3 / span 8;
 		}
 	}
+
+/* Space between the intro and the image */
+	img {
+		margin-block-start: var(--space-md);
+	}
 }
 
 /* Each chapter card is a mini version of its article's opening: light band, accent strip on top, title at the bottom */
