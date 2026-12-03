@@ -16,8 +16,8 @@ The book is set up like a paint chip catalogue. Paint is sold by mood, so each c
 
 Every chapter uses the same three colour roles: a dark, a light and an accent. The dark and light are the calm base, and the accent carries the feeling.
 
-* **Gradients:** indigo, soft pink and lavender. The essay defines gradients as "soft or pastel tones" meant to soothe, so the palette is soft on purpose, using the pinks, purples and blues of bisexual lighting from the text.
-* **Dynamic Identities:** navy, cream and marigold. Navy and cream are the fixed parts of an identity, and marigold is the one element let loose, which is how Davis says a dynamic identity works.
+* **Gradients:** indigo, soft pink and lavender. The essay defines gradients as "soft or pastel tones" meant to soothe, so the palette is soft on purpose, using the pinks, purples and blues inspired by bisexual lighting, sunsets, and vaporware references from the text.
+* **Dynamic Identities:** navy, cream and yellow. Navy and cream are the fixed parts of an identity, and yellow is the one element let loose, which is how Davis says a dynamic identity works.
 * **Hooked on a Feeling:** charcoal, seashell and pink. Rock's first section is "The Head and the Gut". The grey and off-white are the rational head, the neutral colours of luxury branding, and the pink is the gut breaking through.
 
 Sections repeat dark, accent, light as you scroll, so every chapter has the same rhythm in a different mood. The cover stays light and neutral so the three chapter palettes stand out.
