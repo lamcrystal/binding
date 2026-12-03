@@ -65,7 +65,8 @@ main > header {
 
 	/* The whole card is the link, so it fills the card and is easy to tap on a phone Asked Claude for help https://claude.ai/share/44dac5a4-0b19-4ab0-9c97-a3b9dc63fabc */
 	a {
-		min-block-size: 40vh;
+		padding-block-start: var(--space-lg);
+		padding-block-end: var(--space-md);
 		display: flex;
 		flex-direction: column;
 		justify-content: end;
@@ -73,7 +74,6 @@ main > header {
 		text-decoration: none;
 		/* Thin dark line under the accent strip, like the line under the nav on each article */
 		border-block-start: var(--space-xs) solid var(--color-bg);
-		padding-block: var(--space-md);
 		padding-inline: var(--space-md);
 	}
 
