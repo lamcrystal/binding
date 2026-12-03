@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
 
 /* A shared design system for every page: every size and space is built from --text-body, so the whole book scales from one number
-Every article uses the same three colour types (bg, main, accent) and every article's own style.css swaps in its own colour palette.
+Every article uses the same three colour types (bg, main, accent) and every article's own style.css swaps in its own colour palette https://claude.ai/share/16073174-e9ae-414d-8f7d-52f08ae6dd8a .
 Sections repeat dark, accent, light bands as you scroll, so every section has the same rhythm in different moods. */
 
 :root {
@@ -121,11 +121,6 @@ main p {
 a {
 	color: var(--color-accent);
 	text-decoration: underline;
-
-	/* Underline disappears on hover, which works on every colour band */
-	&:hover {
-		text-decoration: none;
-	}
 }
 
 /* Emphasis */
@@ -192,7 +187,7 @@ article > header {
 	background-color: var(--color-main);
 	padding-block-start: var(--space-lg);
 	/* Extra space under the original article link before the first section starts */
-	padding-block-end: var(--space-xl);
+	padding-block-end: var(--space-lg);
 
 	@media (width > 700px) {
 		min-block-size: 70vh;
@@ -265,7 +260,7 @@ article > section {
 		}
 	}
 
-	/* On desktop, a 12-column grid: heading in the left 4 columns, text in the right 8 */
+	/* On desktop, a 12-column grid: heading in the left 4 columns, body text in the right 8 */
 	@media (width > 700px) {
 		display: grid;
 		grid-template-columns: repeat(12, 1fr);
@@ -305,7 +300,7 @@ blockquote {
 	}
 }
 
-/* Quote with a credit underneath(the one at the start of Dynamic Identities) */
+/* Quote/ photo with a credit underneath (like the one at the start of Dynamic Identities) */
 figure {
 	margin-block: var(--space-lg);
 

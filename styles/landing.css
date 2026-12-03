@@ -16,15 +16,26 @@ main > header {
 	padding-block-end: var(--space-md);
 	padding-inline: var(--space-sm);
 
-	/* No width limit so the intro centers across the page */
+	/* No width limit, the grid below sets the width instead */
 	p {
 		max-inline-size: none;
 		margin-block-start: var(--space-md);
 		margin-block-end: 0;
 	}
 
+	/* On desktop the title spans the page and the intro sits in the middle 8 columns, the same as the colophon */
 	@media (width > 700px) {
 		padding-inline: var(--space-lg);
+		display: grid;
+		grid-template-columns: repeat(12, 1fr);
+/* Start at the first line, stretches across all 12 columns */
+		h1 {
+			grid-column: 1 / span 12;
+		}
+/* Starts at line 3 and take 8 columns */
+		p {
+			grid-column: 3 / span 8;
+		}
 	}
 }
 
@@ -45,7 +56,7 @@ main > header {
 		}
 	}
 
-	/* The whole card is the link, so it fills the card and is easy to tap on a phone */
+	/* The whole card is the link, so it fills the card and is easy to tap on a phone Asked Claude for help https://claude.ai/share/44dac5a4-0b19-4ab0-9c97-a3b9dc63fabc */
 	a {
 		min-block-size: 40vh;
 		display: flex;
@@ -119,7 +130,6 @@ main > header {
 	padding-block-start: var(--space-lg);
 	padding-block-end: var(--space-lg);
 
-	/* No width limit so each line centers across its column */
 	p {
 		max-inline-size: none;
 		margin-block-end: var(--space-sm);
