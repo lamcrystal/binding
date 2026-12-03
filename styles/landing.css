@@ -51,7 +51,6 @@ main > header {
 	/* On hover the card flips to its dark and light colours, like the current page in the nav */
 	&:hover {
 		background-color: var(--color-bg);
-		border-block-start-width: var(--space-md);
 
 		a,
 		h2 {
@@ -75,6 +74,7 @@ main > header {
 
 	h2 {
 		color: var(--color-bg);
+		text-decoration: underline;
 	}
 
 	/* Space only between the author and description */
@@ -93,8 +93,8 @@ main > header {
 
 /* Each card borrows its article's palette */
 .gradients {
-	--color-bg: rgb(63, 18, 89);
-	--color-main: rgb(250, 218, 235);
+	--color-bg: rgb(69, 22, 96);
+	--color-main: rgb(255, 214, 236);
 	--color-accent: rgb(160, 168, 255);
 }
 

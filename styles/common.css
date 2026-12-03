@@ -189,10 +189,6 @@ article > header {
 	/* Extra space under the original article link before the first section starts */
 	padding-block-end: var(--space-lg);
 
-	@media (width > 700px) {
-		min-block-size: 70vh;
-	}
-
 	/* Author, date, source */
 	p,
 	time {
@@ -215,17 +211,13 @@ article > header {
 		color: var(--color-bg);
 	}
 
-	/* A tiny paint chip under the byline: the chapter's three colours, with the feeling its reading describes written underneath */
+	/* A tiny paint chip under the source link: a white card holding the chapter's three colours, like the chips in the cover image */
 	.chip {
-		display: flex;
-		flex-direction: column;
-		align-items: start;
-		gap: var(--space-xs);
+		inline-size: var(--space-md);
 		margin-block-start: var(--space-md);
 
-		svg {
-			inline-size: var(--space-md);
-			stroke: var(--color-bg);
+		.card {
+			fill: white;
 		}
 
 		.swatch-light {
