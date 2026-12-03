@@ -15,6 +15,7 @@ main > header {
 	padding-block-start: var(--space-lg);
 	padding-block-end: var(--space-md);
 	padding-inline: var(--space-sm);
+	text-wrap: balance;
 
 	/* No width limit, the grid below sets the width instead */
 	p {
@@ -126,6 +127,7 @@ main > header {
 /* Colophon centered and small like the back page of a book, with a thin line above it which acts like a new page/ page break */
 .colophon {
 	text-align: center;
+	text-wrap: balance;
 	font-size: var(--text-sm);
 	border-block-start: var(--space-xs) solid var(--color-main);
 	margin-block-start: var(--space-lg);
