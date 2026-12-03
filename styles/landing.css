@@ -28,12 +28,14 @@ main > header {
 		padding-inline: var(--space-lg);
 		display: grid;
 		grid-template-columns: repeat(12, 1fr);
+
 /* Start at the first line, stretches across all 12 columns */
 		h1 {
 			grid-column: 1 / span 12;
 		}
 /* Starts at line 3 and take 8 columns */
-		p {
+		p,
+		img {
 			grid-column: 3 / span 8;
 		}
 	}
